@@ -14,12 +14,12 @@ x install CLIProxyAPI
 
 ## 代码洞察
 
-合计: **942,082** 行代码（覆盖前 5 种语言、共 **2568** 个文件）。
+合计: **1,050,448** 行代码（覆盖前 5 种语言、共 **2698** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 924,412 | 34,295 | 77,430 | 2523 |
-| Json | 12,268 | 0 | 0 | 13 |
+| Go | 1,032,778 | 37,793 | 84,255 | 2652 |
+| Json | 12,268 | 0 | 0 | 14 |
 | C | 2,184 | 3 | 221 | 16 |
 | Rust | 1,992 | 0 | 193 | 15 |
 | Python | 644 | 1 | 46 | 1 |
@@ -31,44 +31,44 @@ x install CLIProxyAPI
 
 ## 发布
 
-- **最新版本**: `v8.1.8` (2026-11-27)
-- **最近提交**: 2026-11-27
+- **最新版本**: `v8.1.10` (2026-12-01)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 59,737 · **Fork**: 9,164 · **开放 issue**: 4,553 · **贡献者**: 264
+- **Star**: 59,825 · **Fork**: 9,184 · **开放 issue**: 4,573 · **贡献者**: 264
 
 ## 累计统计
 
-- **发布数**: 951 · **已合并 PR**: 893 · **开放 PR**: 67 · **已关闭 issue**: 4494 · **开放 issue**: 59 · **提交数**: 5293
+- **发布数**: 953 · **已合并 PR**: 895 · **开放 PR**: 76 · **已关闭 issue**: 4518 · **开放 issue**: 55 · **提交数**: 5333
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 41 | 49 | 56 | 970 | 21 | 520 |
-| last60d | 2026-10-01 | 82 | 114 | 62 | 1382 | 43 | 968 |
-| 90d | 2026-09-01 | 100 | 178 | 66 | 1808 | 51 | 1448 |
-| last180d | 2026-06-03 | 100 | 351 | 66 | 2660 | 56 | 2356 |
-| 360d | 2025-12-05 | 100 | 778 | 66 | 4267 | 59 | 3643 |
-| last720d | 2024-12-10 | 100 | 893 | 66 | 4494 | 59 | 5293 |
+| 30d | 2026-11-01 | 43 | 46 | 64 | 975 | 17 | 559 |
+| last60d | 2026-10-02 | 82 | 114 | 71 | 1395 | 39 | 1007 |
+| 90d | 2026-09-02 | 100 | 178 | 75 | 1817 | 47 | 1487 |
+| last180d | 2026-06-04 | 100 | 353 | 75 | 2676 | 52 | 2395 |
+| 360d | 2025-12-06 | 100 | 775 | 75 | 4288 | 55 | 3682 |
+| last720d | 2024-12-11 | 100 | 895 | 75 | 4518 | 55 | 5333 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.8/checksums.txt) | 1.0 KiB | `other` |
-| [CLIProxyAPI_8.1.8_darwin_aarch64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.8/CLIProxyAPI_8.1.8_darwin_aarch64.tar.gz) | 24.0 MiB | `native/darwin/arm64` |
-| [CLIProxyAPI_8.1.8_darwin_amd64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.8/CLIProxyAPI_8.1.8_darwin_amd64.tar.gz) | 26.0 MiB | `native/darwin/x64` |
-| [CLIProxyAPI_8.1.8_freebsd_aarch64_no-plugin.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.8/CLIProxyAPI_8.1.8_freebsd_aarch64_no-plugin.tar.gz) | 23.3 MiB | `native/linux/arm64` |
-| [CLIProxyAPI_8.1.8_freebsd_amd64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.8/CLIProxyAPI_8.1.8_freebsd_amd64.tar.gz) | 26.1 MiB | `native/linux/x64` |
-| [CLIProxyAPI_8.1.8_linux_aarch64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.8/CLIProxyAPI_8.1.8_linux_aarch64.tar.gz) | 23.5 MiB | `native/linux/arm64` |
-| [CLIProxyAPI_8.1.8_linux_aarch64_no-plugin.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.8/CLIProxyAPI_8.1.8_linux_aarch64_no-plugin.tar.gz) | 23.4 MiB | `native/linux/arm64` |
-| [CLIProxyAPI_8.1.8_linux_amd64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.8/CLIProxyAPI_8.1.8_linux_amd64.tar.gz) | 26.1 MiB | `native/linux/x64` |
-| [CLIProxyAPI_8.1.8_linux_amd64_no-plugin.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.8/CLIProxyAPI_8.1.8_linux_amd64_no-plugin.tar.gz) | 25.9 MiB | `native/linux/x64` |
-| [CLIProxyAPI_8.1.8_windows_aarch64.zip](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.8/CLIProxyAPI_8.1.8_windows_aarch64.zip) | 23.5 MiB | `native/win/arm64` |
-| [CLIProxyAPI_8.1.8_windows_amd64.zip](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.8/CLIProxyAPI_8.1.8_windows_amd64.zip) | 26.4 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.10/checksums.txt) | 1.1 KiB | `other` |
+| [CLIProxyAPI_8.1.10_darwin_aarch64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.10/CLIProxyAPI_8.1.10_darwin_aarch64.tar.gz) | 24.9 MiB | `native/darwin/arm64` |
+| [CLIProxyAPI_8.1.10_darwin_amd64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.10/CLIProxyAPI_8.1.10_darwin_amd64.tar.gz) | 27.1 MiB | `native/darwin/x64` |
+| [CLIProxyAPI_8.1.10_freebsd_aarch64_no-plugin.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.10/CLIProxyAPI_8.1.10_freebsd_aarch64_no-plugin.tar.gz) | 24.2 MiB | `native/linux/arm64` |
+| [CLIProxyAPI_8.1.10_freebsd_amd64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.10/CLIProxyAPI_8.1.10_freebsd_amd64.tar.gz) | 27.1 MiB | `native/linux/x64` |
+| [CLIProxyAPI_8.1.10_linux_aarch64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.10/CLIProxyAPI_8.1.10_linux_aarch64.tar.gz) | 24.4 MiB | `native/linux/arm64` |
+| [CLIProxyAPI_8.1.10_linux_aarch64_no-plugin.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.10/CLIProxyAPI_8.1.10_linux_aarch64_no-plugin.tar.gz) | 24.3 MiB | `native/linux/arm64` |
+| [CLIProxyAPI_8.1.10_linux_amd64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.10/CLIProxyAPI_8.1.10_linux_amd64.tar.gz) | 27.1 MiB | `native/linux/x64` |
+| [CLIProxyAPI_8.1.10_linux_amd64_no-plugin.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.10/CLIProxyAPI_8.1.10_linux_amd64_no-plugin.tar.gz) | 27.0 MiB | `native/linux/x64` |
+| [CLIProxyAPI_8.1.10_windows_aarch64.zip](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.10/CLIProxyAPI_8.1.10_windows_aarch64.zip) | 24.4 MiB | `native/win/arm64` |
+| [CLIProxyAPI_8.1.10_windows_amd64.zip](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.10/CLIProxyAPI_8.1.10_windows_amd64.zip) | 27.4 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -79,4 +79,4 @@ CLIProxyAPI 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T06:11:25Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T14:18:49Z._
