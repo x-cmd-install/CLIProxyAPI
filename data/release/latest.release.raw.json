@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1084,
       "digest": "sha256:c3e899ed5aeb20a17e30614324c2481fd1d2ed2251277fa839698a39acf8011d",
-      "download_count": 714,
+      "download_count": 2081,
       "created_at": "2026-12-04T05:55:15Z",
       "updated_at": "2026-12-04T05:55:16Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 26399949,
       "digest": "sha256:88ad1563ce06045fa66695b74cfed5970347026b628b7c16eecc0ec8c812791d",
-      "download_count": 444,
+      "download_count": 773,
       "created_at": "2026-12-04T05:51:28Z",
       "updated_at": "2026-12-04T05:51:30Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_darwin_aarch64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 28654337,
       "digest": "sha256:dc770ff9a08d7a68050b4564a5281f29d00a23b6e2e7bfcb506a55f20fd9a616",
-      "download_count": 51,
+      "download_count": 110,
       "created_at": "2026-12-04T05:54:15Z",
       "updated_at": "2026-12-04T05:54:17Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 25635786,
       "digest": "sha256:5435c1f73a3d794b71f3d1ac8407ed0a880c404214744995c353563fd94d609c",
-      "download_count": 12,
+      "download_count": 16,
       "created_at": "2026-12-04T05:51:21Z",
       "updated_at": "2026-12-04T05:51:27Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_freebsd_aarch64_no-plugin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 28691039,
       "digest": "sha256:67df8cacf74899d5a5a732d40988c94039f72c414933c768c9f967ad6c5fc85e",
-      "download_count": 34,
+      "download_count": 75,
       "created_at": "2026-12-04T05:50:58Z",
       "updated_at": "2026-12-04T05:50:59Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_freebsd_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 25815884,
       "digest": "sha256:522a0aa3b7a9e97eb5e688acfebb3e17b1935d783a9622416f788c7d8b37971b",
-      "download_count": 115,
+      "download_count": 284,
       "created_at": "2026-12-04T05:51:25Z",
       "updated_at": "2026-12-04T05:51:26Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_linux_aarch64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 25680803,
       "digest": "sha256:8e2ea994baba9c189e203c04d3cb4df69c49df31ff29b1896716d420d98d867b",
-      "download_count": 25,
+      "download_count": 57,
       "created_at": "2026-12-04T05:51:12Z",
       "updated_at": "2026-12-04T05:51:13Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_linux_aarch64_no-plugin.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 28701649,
       "digest": "sha256:7df6aaf5a9bb31d0dd7b1504ef8698324a838dfb659811900f7e38c89af940ac",
-      "download_count": 1153,
+      "download_count": 2694,
       "created_at": "2026-12-04T05:51:20Z",
       "updated_at": "2026-12-04T05:51:21Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_linux_amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 28560044,
       "digest": "sha256:d547c7794cb86f72fd8bd5bb3cfee6ef83147b18efa8b08261f916d051142d2b",
-      "download_count": 76,
+      "download_count": 181,
       "created_at": "2026-12-04T05:50:30Z",
       "updated_at": "2026-12-04T05:50:31Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_linux_amd64_no-plugin.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 25846761,
       "digest": "sha256:d31ce837f1810c81289c3e767c8a86b7a0071bf9fc6d7dd83880f7f118ed732a",
-      "download_count": 26,
+      "download_count": 54,
       "created_at": "2026-12-04T05:52:57Z",
       "updated_at": "2026-12-04T05:52:59Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_windows_aarch64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 29010781,
       "digest": "sha256:ef88332087e24b087fb52ca9a41ed8ed50f86799e1d9d4b3e6b04e371cfc3921",
-      "download_count": 869,
+      "download_count": 1521,
       "created_at": "2026-12-04T05:52:07Z",
       "updated_at": "2026-12-04T05:52:09Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.15/CLIProxyAPI_8.1.15_windows_amd64.zip"
@@ -438,8 +438,8 @@
   "body": "<!-- cliproxyapi-linux-release-assets:start -->\n## Linux release assets\n\n- `CLIProxyAPI_<version>_linux_<arch>.tar.gz` is the default Linux build. It supports dynamic library plugins and is built against a GLIBC 2.17 baseline.\n- `CLIProxyAPI_<version>_linux_<arch>_no-plugin.tar.gz` is the portable Linux build for musl-based or older systems such as OpenWrt. It does not support dynamic library plugins.\n\n## FreeBSD release assets\n\n- `CLIProxyAPI_<version>_freebsd_aarch64_no-plugin.tar.gz` is the FreeBSD arm64 build. It is built without CGO and does not support dynamic library plugins.\n\n<!-- cliproxyapi-linux-release-assets:end -->\n\n## Changelog\n\n- fix(handlers,pluginhost,auth): reconcile post-terminal SSE/WS delivery for plugin streams (36a31363c)\n- fix(openai,pluginhost,helps): harden WS disconnect race, error-chunk delivery release, and terminal scan (684bf158f)\n- fix(auth): buffer fragmented terminal SSE lines across stream chunks (8d9ee55a2)\n- fix(auth): reconcile delivered incomplete terminal results on early cancel (fc32eca27)\n- feat(copilot): add grok responses tool translation (bef4e229e)\n- Merge pull request #8791 from router-for-me/copilot (4288ebb7c)\n- fix(claude): derive per-credential UUIDv4 session IDs for cloaked requests (901b3aa6c)\n- fix(auth): pin bound Antigravity requests to committed credential and preserve upstream errors (9476af88c)\n- fix(claude): preserve caller 5m cache TTL and support cloak.cache-ttl (bb282dba5)\n- fix(claude): label proxy cooldown countdown as retry after (a5b377eea)\n- fix(auth): preserve manager-owned runtime state across PersistMetadataEntry saves (fb522bb3e)\n- fix(auth): normalize Antigravity scope sets and allow same-account metadata backfill (bae1224e0)\n- fix(cache): slide standalone Antigravity signature ownership TTL on owner hits (43f079254)\n- fix(auth): read live Antigravity model state after same-credential OAuth refresh (517e94e59)\n- Merge pull request #8733 from sususu98/fix/plugin-stream-post-terminal-delivery (c671ec6b4)\n- fix(signature): require object checks for Gemini tool call and response parts (615ba030f)\n- fix(executor): require object checks for functionResponse and function_response in pendingModelContentIndex (3de9698ca)\n- fix(antigravity): handle snake_case signatures and null tool fields in reasoning replay (a3e65a5c1)\n- fix(antigravity): scan all candidate finish reasons and exclude unspecified values from stream terminal detection (7f09ac5ed)\n- fix(executor): harden antigravity continuation candidate validation and fallback merge (27e3c8370)\n- fix(antigravity): require array check before falling back in summary extraction (e296df896)\n- fix(antigravity): normalize non-object generationConfig before merging alias fields (eec53e0bc)\n- fix(antigravity): handle non-terminal placeholder finish reasons and null continuation fields (aa1decff9)\n- fix(antigravity): require object checks for media and system instruction fields (6417389cb)\n- fix(translator): require object checks in Gemini function part helpers (f46cc8fd2)\n- fix(translator): compare roles case-insensitively and require object functionResponse in turn splitting (0e81cba10)\n- fix(translator): validate Antigravity payload fields and snake_case aliases (dcd2a50b1)\n- fix(antigravity): require object checks in inline data and function response helpers (25c0e34ab)\n- fix(translator): preserve responseJsonSchema when responseSchema is null (fa2973511)\n- fix(translator): require object functionResponse and case-insensitive model roles in Gemini backfill (74087102b)\n- fix(management): write source auth file disabled updates atomically (883470523)\n- fix(antigravity): merge adjacent user turns after dropping emptied Claude model turns (ee2d75d3d)\n- fix(thinking): support numeric ProtoJSON thinkingLevel enum values in Gemini extraction (34be002e5)\n- fix(helps): release TransportCache mutex before calling build in Get (cc4501058)\n- fix(management): restore overwritten plugin auth records atomically (92eac95a2)\n- fix(handlers): return cancellation error before first stream chunk in model execution (06c1534ac)\n- fix(auth): honor credential_quota in model projections over short non-quota errors (de7e84f79)\n- fix(registry): add per-attempt timeout and proxy-url support to catalog fetches (63b80cfd7)\n- fix(antigravity): honor caller cancellation in credential singleflight waiters (a7422fcd1)\n- fix(antigravity): inspect flat details and camelCase quota metadata, and extract numeric pa_id (78cb8cb4d)\n- fix(signature): require array checks in geminiContents to prevent non-array shadowing (ddf214c57)\n- fix(antigravity): scan multi-element streaming RPC arrays for error objects (0b5e85c4f)\n- fix(auth): allow persisted catalog fallback when local KV snapshot mismatches (4f4c120da)\n- fix(openai): wait for active data writes before terminal websocket close (e740a337a)\n- fix(codex): reconcile overload retry-after and websocket failover (df35c451a)\n- fix(antigravity): recognize contact-support TOS violation ErrorInfo reasons on HTTP 403 (720de54a1)\n\n\n## What's Changed\n* feat(copilot): add grok responses tool translation by @hkfires in https://github.com/router-for-me/CLIProxyAPI/pull/8791\n* fix(handlers,pluginhost,auth): reconcile post-terminal SSE/WS delivery for plugin streams by @sususu98 in https://github.com/router-for-me/CLIProxyAPI/pull/8733\n\n\n**Full Changelog**: https://github.com/router-for-me/CLIProxyAPI/compare/v8.1.14...v8.1.15\n",
   "reactions": {
     "url": "https://api.github.com/repos/router-for-me/CLIProxyAPI/releases/468744533/reactions",
-    "total_count": 1,
-    "+1": 1,
+    "total_count": 2,
+    "+1": 2,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
