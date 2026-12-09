@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1084,
       "digest": "sha256:95b8792dafef9d9c38301594acd2b9419d4869d79cc28168b3ea57c031455471",
-      "download_count": 1619,
+      "download_count": 3027,
       "created_at": "2026-12-07T16:19:23Z",
       "updated_at": "2026-12-07T16:19:24Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 26661866,
       "digest": "sha256:dedbb5b69e4f84dfc3624a9f3daff60b185df7e88c358c42948fe858b0cbaafb",
-      "download_count": 648,
+      "download_count": 1086,
       "created_at": "2026-12-07T16:17:11Z",
       "updated_at": "2026-12-07T16:17:13Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_darwin_aarch64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 28944747,
       "digest": "sha256:0d964c9d6ead108f9e95a2d5637bb77b17e991b14506f51b5625151d191cb136",
-      "download_count": 93,
+      "download_count": 149,
       "created_at": "2026-12-07T16:18:38Z",
       "updated_at": "2026-12-07T16:18:40Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 25888086,
       "digest": "sha256:0ca63657fee30ad312fd43c7551d54099408356240be371107704bf6fa0831a2",
-      "download_count": 23,
+      "download_count": 29,
       "created_at": "2026-12-07T16:16:29Z",
       "updated_at": "2026-12-07T16:16:31Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_freebsd_aarch64_no-plugin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 28976545,
       "digest": "sha256:46088dade4894830ee6108c6aa68d5e0d80ddd86869f94c26cc9f83c4e862dac",
-      "download_count": 62,
+      "download_count": 118,
       "created_at": "2026-12-07T16:16:56Z",
       "updated_at": "2026-12-07T16:16:58Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_freebsd_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 26069656,
       "digest": "sha256:917b530a14111b1a27d3f0e24a1623685936bdff324044c2a1bd09b7dabf0301",
-      "download_count": 262,
+      "download_count": 439,
       "created_at": "2026-12-07T16:17:10Z",
       "updated_at": "2026-12-07T16:17:12Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_linux_aarch64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 25947315,
       "digest": "sha256:c06ba774ed0e59e41b316d2f8fa5e86d9c704c92717576685c20eb07e0683db5",
-      "download_count": 44,
+      "download_count": 85,
       "created_at": "2026-12-07T16:16:38Z",
       "updated_at": "2026-12-07T16:16:40Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_linux_aarch64_no-plugin.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 28998857,
       "digest": "sha256:67ee9854c9ce27646a42d9a42d274a463d5120e4824ecf7289a6edb3f9ce7c1c",
-      "download_count": 2181,
+      "download_count": 3728,
       "created_at": "2026-12-07T16:17:39Z",
       "updated_at": "2026-12-07T16:17:41Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_linux_amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 28849622,
       "digest": "sha256:d36efd0f28c0cab42cf1b563cac312aae413fd6c1f4013da1f5bdb82bd7a8357",
-      "download_count": 172,
+      "download_count": 323,
       "created_at": "2026-12-07T16:16:33Z",
       "updated_at": "2026-12-07T16:16:34Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_linux_amd64_no-plugin.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 26106192,
       "digest": "sha256:1eccac9d201b8dcec3c46aea987dd4b61a81315e152366df417f98d438e2d05b",
-      "download_count": 46,
+      "download_count": 114,
       "created_at": "2026-12-07T16:18:34Z",
       "updated_at": "2026-12-07T16:18:35Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_windows_aarch64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 29306886,
       "digest": "sha256:a15472d6e23b3931d34551d029922c7d1d173a3230ffe79b468f0d151f8c79c5",
-      "download_count": 1245,
+      "download_count": 2067,
       "created_at": "2026-12-07T16:17:50Z",
       "updated_at": "2026-12-07T16:17:52Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.18/CLIProxyAPI_8.1.18_windows_amd64.zip"
@@ -438,8 +438,8 @@
   "body": "<!-- cliproxyapi-linux-release-assets:start -->\n## Linux release assets\n\n- `CLIProxyAPI_<version>_linux_<arch>.tar.gz` is the default Linux build. It supports dynamic library plugins and is built against a GLIBC 2.17 baseline.\n- `CLIProxyAPI_<version>_linux_<arch>_no-plugin.tar.gz` is the portable Linux build for musl-based or older systems such as OpenWrt. It does not support dynamic library plugins.\n\n## FreeBSD release assets\n\n- `CLIProxyAPI_<version>_freebsd_aarch64_no-plugin.tar.gz` is the FreeBSD arm64 build. It is built without CGO and does not support dynamic library plugins.\n\n<!-- cliproxyapi-linux-release-assets:end -->\n\n## Changelog\n\n- fix(claude): emit empty tools array for cloaked sdk-cli requests (4264d35a8)\n- fix(interactions): hoist leading system/developer responses items and scope Devin sanitizer (012b0eb04)\n- fix(translator): handle codex message phase and separate visible messages (93ee0b484)\n- feat(codex): support per-credential disable-image-generation override (a44702efb)\n- fix(codex): preserve explicit pending tool calls across intervening messages (c8c22496b)\n- feat(pluginhost): support Responses compaction for non-Responses plugin executors (5780455b2)\n- fix(antigravity): recognize all credits balance exhaustion reasons (c06193870)\n- fix(antigravity): parse resets-in durations and LocalizedMessage retry hints on 429 (60be7d9ea)\n- fix(devin): stream Claude messages content once thinking signature completes (78d0f22f4)\n- fix(util): reconcile shared property constraints across anyOf and oneOf branches (5bb82b203)\n- fix(store): preserve pre-send classification for object refresh probes and add unconditional mode (0a553ae08)\n- fix(codex): treat subscription sharing usage limit as account quota 429 (4b6f627dd)\n\n\n**Full Changelog**: https://github.com/router-for-me/CLIProxyAPI/compare/v8.1.17...v8.1.18\n",
   "reactions": {
     "url": "https://api.github.com/repos/router-for-me/CLIProxyAPI/releases/472564547/reactions",
-    "total_count": 3,
-    "+1": 2,
+    "total_count": 5,
+    "+1": 4,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
