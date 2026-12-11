@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1084,
       "digest": "sha256:558e4575167fad940049d69051f6c42f5141e1a7081ea92cd13b777ae8c551c3",
-      "download_count": 1115,
+      "download_count": 2761,
       "created_at": "2026-12-10T01:53:50Z",
       "updated_at": "2026-12-10T01:53:50Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 26822181,
       "digest": "sha256:7d247127f44a30e0f120b45e0e7ec25514ff7b6bc4707816d8c81c989f72c8b3",
-      "download_count": 591,
+      "download_count": 1045,
       "created_at": "2026-12-10T01:50:31Z",
       "updated_at": "2026-12-10T01:50:32Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/CLIProxyAPI_8.1.20_darwin_aarch64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 29121461,
       "digest": "sha256:9d0008fffa08156ade6c9712eaf39800ed891b5ecd854e1115905470f5647b16",
-      "download_count": 63,
+      "download_count": 124,
       "created_at": "2026-12-10T01:52:53Z",
       "updated_at": "2026-12-10T01:52:58Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/CLIProxyAPI_8.1.20_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 26043147,
       "digest": "sha256:6eb80b7734de51a4fe014b6b9e924bd7e69e6940dc3fb13e9a5e95218e75a08f",
-      "download_count": 14,
+      "download_count": 24,
       "created_at": "2026-12-10T01:50:47Z",
       "updated_at": "2026-12-10T01:50:49Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/CLIProxyAPI_8.1.20_freebsd_aarch64_no-plugin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 29148534,
       "digest": "sha256:e6f38e8ad6c728f371fb071eb90733054671a8d39f57e5e223f56abf3f5953e4",
-      "download_count": 41,
+      "download_count": 104,
       "created_at": "2026-12-10T01:51:37Z",
       "updated_at": "2026-12-10T01:51:38Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/CLIProxyAPI_8.1.20_freebsd_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 26223313,
       "digest": "sha256:c7d6c361fd8213402029cabdd67bb7610548b585151d43bf32763c567a71d133",
-      "download_count": 175,
+      "download_count": 391,
       "created_at": "2026-12-10T01:50:44Z",
       "updated_at": "2026-12-10T01:50:45Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/CLIProxyAPI_8.1.20_linux_aarch64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 26096627,
       "digest": "sha256:603dd44e8e2233e51c22aee17684dbbaa2ac3d50f89d9e9cb0ac375f81663218",
-      "download_count": 32,
+      "download_count": 80,
       "created_at": "2026-12-10T01:50:41Z",
       "updated_at": "2026-12-10T01:50:42Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/CLIProxyAPI_8.1.20_linux_aarch64_no-plugin.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 29174724,
       "digest": "sha256:728b1601d5b58650d62f5d64ca2425d2e9483decf1800415b5648b256f80d892",
-      "download_count": 1577,
+      "download_count": 3594,
       "created_at": "2026-12-10T01:51:09Z",
       "updated_at": "2026-12-10T01:51:10Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/CLIProxyAPI_8.1.20_linux_amd64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 29021351,
       "digest": "sha256:198d6ac512a86673c600678f241ee3041d456f940eb3d28fff4e744a91124cb8",
-      "download_count": 98,
+      "download_count": 234,
       "created_at": "2026-12-10T01:50:14Z",
       "updated_at": "2026-12-10T01:50:16Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/CLIProxyAPI_8.1.20_linux_amd64_no-plugin.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 26255330,
       "digest": "sha256:55aad9e557c962d32b5c686412292794a7856cd8dbd313054afb95a8570bed1d",
-      "download_count": 45,
+      "download_count": 96,
       "created_at": "2026-12-10T01:52:46Z",
       "updated_at": "2026-12-10T01:52:47Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/CLIProxyAPI_8.1.20_windows_aarch64.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 29473097,
       "digest": "sha256:7598b923f7abb59ea58fc5a266901ca1eccdb183d14c4a2d86ee270bb717d359",
-      "download_count": 1175,
+      "download_count": 2152,
       "created_at": "2026-12-10T01:50:36Z",
       "updated_at": "2026-12-10T01:50:38Z",
       "browser_download_url": "https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.20/CLIProxyAPI_8.1.20_windows_amd64.zip"
@@ -438,8 +438,8 @@
   "body": "<!-- cliproxyapi-linux-release-assets:start -->\n## Linux release assets\n\n- `CLIProxyAPI_<version>_linux_<arch>.tar.gz` is the default Linux build. It supports dynamic library plugins and is built against a GLIBC 2.17 baseline.\n- `CLIProxyAPI_<version>_linux_<arch>_no-plugin.tar.gz` is the portable Linux build for musl-based or older systems such as OpenWrt. It does not support dynamic library plugins.\n\n## FreeBSD release assets\n\n- `CLIProxyAPI_<version>_freebsd_aarch64_no-plugin.tar.gz` is the FreeBSD arm64 build. It is built without CGO and does not support dynamic library plugins.\n\n<!-- cliproxyapi-linux-release-assets:end -->\n\n## Changelog\n\n- fix(auth): scope signed-history replay guard to Antigravity attempts (2d4b635df)\n- fix(antigravity): inherit static web search for thinking variants (a5f818fb6)\n- feat(auth): add Google AI Ultra OAuth login flow (8aaf875c8)\n\n\n**Full Changelog**: https://github.com/router-for-me/CLIProxyAPI/compare/v8.1.19...v8.1.20\n",
   "reactions": {
     "url": "https://api.github.com/repos/router-for-me/CLIProxyAPI/releases/476060833/reactions",
-    "total_count": 1,
-    "+1": 1,
+    "total_count": 4,
+    "+1": 4,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
