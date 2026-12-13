@@ -37,22 +37,22 @@ Total: **1,171,463** lines of code across **2850** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 60,525 · **Forks**: 9,261 · **Open issues**: 4,824 · **Contributors**: 268
+- **Stars**: 60,576 · **Forks**: 9,271 · **Open issues**: 4,836 · **Contributors**: 268
 
 ## Totals (cumulative)
 
-- **Releases**: 966 · **Merged PRs**: 908 · **Open PRs**: 145 · **Closed issues**: 4771 · **Open issues**: 53 · **Commits**: 5555
+- **Releases**: 966 · **Merged PRs**: 911 · **Open PRs**: 148 · **Closed issues**: 4775 · **Open issues**: 61 · **Commits**: 5555
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 37 | 31 | 126 | 1073 | 25 | 672 |
-| last60d | 2026-10-13 | 77 | 104 | 141 | 1497 | 40 | 1124 |
-| 90d | 2026-09-13 | 100 | 159 | 143 | 1900 | 48 | 1542 |
-| last180d | 2026-06-15 | 100 | 346 | 144 | 2850 | 50 | 2520 |
-| 360d | 2025-12-17 | 100 | 742 | 144 | 4479 | 53 | 3802 |
-| last720d | 2024-12-22 | 100 | 908 | 144 | 4771 | 53 | 5555 |
+| 30d | 2026-11-13 | 35 | 33 | 129 | 1065 | 33 | 580 |
+| last60d | 2026-10-14 | 77 | 107 | 145 | 1486 | 48 | 1020 |
+| 90d | 2026-09-14 | 100 | 156 | 147 | 1885 | 56 | 1421 |
+| last180d | 2026-06-16 | 100 | 345 | 148 | 2851 | 58 | 2441 |
+| 360d | 2025-12-18 | 100 | 741 | 148 | 4471 | 61 | 3720 |
+| last720d | 2024-12-23 | 100 | 911 | 148 | 4775 | 61 | 5555 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for CLIProxyAPI lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T13:41:56Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T11:42:14Z._
