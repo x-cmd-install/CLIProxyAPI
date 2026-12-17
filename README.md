@@ -14,11 +14,11 @@ x install CLIProxyAPI
 
 ## Code insight
 
-Total: **1,204,317** lines of code across **2951** files in the top 5 languages.
+Total: **1,209,777** lines of code across **2954** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,185,927 | 41,931 | 94,921 | 2905 |
+| Go | 1,191,387 | 42,105 | 95,321 | 2908 |
 | Json | 12,926 | 0 | 0 | 14 |
 | C | 2,184 | 3 | 221 | 16 |
 | Rust | 1,992 | 0 | 193 | 15 |
@@ -31,44 +31,44 @@ Total: **1,204,317** lines of code across **2951** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v8.1.28` (2026-12-16)
+- **Latest**: `v8.1.29` (2026-12-16)
 - **Last commit**: 2026-12-16
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 60,769 · **Forks**: 9,305 · **Open issues**: 4,861 · **Contributors**: 270
+- **Stars**: 60,809 · **Forks**: 9,312 · **Open issues**: 4,864 · **Contributors**: 271
 
 ## Totals (cumulative)
 
-- **Releases**: 971 · **Merged PRs**: 917 · **Open PRs**: 172 · **Closed issues**: 4811 · **Open issues**: 50 · **Commits**: 5632
+- **Releases**: 972 · **Merged PRs**: 922 · **Open PRs**: 171 · **Closed issues**: 4816 · **Open issues**: 48 · **Commits**: 5640
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 36 | 36 | 149 | 1064 | 22 | 647 |
-| last60d | 2026-10-17 | 77 | 109 | 165 | 1477 | 35 | 1087 |
-| 90d | 2026-09-17 | 100 | 155 | 168 | 1875 | 45 | 1488 |
-| last180d | 2026-06-19 | 100 | 346 | 172 | 2868 | 47 | 2508 |
-| 360d | 2025-12-21 | 100 | 735 | 172 | 4487 | 50 | 3787 |
-| last720d | 2024-12-26 | 100 | 917 | 172 | 4811 | 50 | 5632 |
+| 30d | 2026-11-17 | 35 | 37 | 147 | 1056 | 20 | 653 |
+| last60d | 2026-10-18 | 78 | 112 | 164 | 1468 | 32 | 1093 |
+| 90d | 2026-09-18 | 100 | 158 | 167 | 1863 | 43 | 1494 |
+| last180d | 2026-06-20 | 100 | 351 | 171 | 2866 | 45 | 2514 |
+| 360d | 2025-12-22 | 100 | 737 | 171 | 4482 | 48 | 3793 |
+| last720d | 2024-12-27 | 100 | 922 | 171 | 4816 | 48 | 5640 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/checksums.txt) | 1.1 KiB | `other` |
-| [CLIProxyAPI_8.1.28_darwin_aarch64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_darwin_aarch64.tar.gz) | 25.9 MiB | `native/darwin/arm64` |
-| [CLIProxyAPI_8.1.28_darwin_amd64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_darwin_amd64.tar.gz) | 28.1 MiB | `native/darwin/x64` |
-| [CLIProxyAPI_8.1.28_freebsd_aarch64_no-plugin.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_freebsd_aarch64_no-plugin.tar.gz) | 25.1 MiB | `native/linux/arm64` |
-| [CLIProxyAPI_8.1.28_freebsd_amd64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_freebsd_amd64.tar.gz) | 28.1 MiB | `native/linux/x64` |
-| [CLIProxyAPI_8.1.28_linux_aarch64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_linux_aarch64.tar.gz) | 25.3 MiB | `native/linux/arm64` |
-| [CLIProxyAPI_8.1.28_linux_aarch64_no-plugin.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_linux_aarch64_no-plugin.tar.gz) | 25.2 MiB | `native/linux/arm64` |
-| [CLIProxyAPI_8.1.28_linux_amd64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_linux_amd64.tar.gz) | 28.2 MiB | `native/linux/x64` |
-| [CLIProxyAPI_8.1.28_linux_amd64_no-plugin.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_linux_amd64_no-plugin.tar.gz) | 28.0 MiB | `native/linux/x64` |
-| [CLIProxyAPI_8.1.28_windows_aarch64.zip](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_windows_aarch64.zip) | 25.3 MiB | `native/win/arm64` |
-| [CLIProxyAPI_8.1.28_windows_amd64.zip](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.28/CLIProxyAPI_8.1.28_windows_amd64.zip) | 28.5 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/checksums.txt) | 1.1 KiB | `other` |
+| [CLIProxyAPI_8.1.29_darwin_aarch64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_darwin_aarch64.tar.gz) | 26.0 MiB | `native/darwin/arm64` |
+| [CLIProxyAPI_8.1.29_darwin_amd64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_darwin_amd64.tar.gz) | 28.2 MiB | `native/darwin/x64` |
+| [CLIProxyAPI_8.1.29_freebsd_aarch64_no-plugin.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_freebsd_aarch64_no-plugin.tar.gz) | 25.3 MiB | `native/linux/arm64` |
+| [CLIProxyAPI_8.1.29_freebsd_amd64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_freebsd_amd64.tar.gz) | 28.3 MiB | `native/linux/x64` |
+| [CLIProxyAPI_8.1.29_linux_aarch64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_linux_aarch64.tar.gz) | 25.4 MiB | `native/linux/arm64` |
+| [CLIProxyAPI_8.1.29_linux_aarch64_no-plugin.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_linux_aarch64_no-plugin.tar.gz) | 25.3 MiB | `native/linux/arm64` |
+| [CLIProxyAPI_8.1.29_linux_amd64.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_linux_amd64.tar.gz) | 28.3 MiB | `native/linux/x64` |
+| [CLIProxyAPI_8.1.29_linux_amd64_no-plugin.tar.gz](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_linux_amd64_no-plugin.tar.gz) | 28.1 MiB | `native/linux/x64` |
+| [CLIProxyAPI_8.1.29_windows_aarch64.zip](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_windows_aarch64.zip) | 25.5 MiB | `native/win/arm64` |
+| [CLIProxyAPI_8.1.29_windows_amd64.zip](https://github.com/router-for-me/CLIProxyAPI/releases/download/v8.1.29/CLIProxyAPI_8.1.29_windows_amd64.zip) | 28.6 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -79,4 +79,4 @@ Install metadata for CLIProxyAPI lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:03:14Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T04:40:25Z._
